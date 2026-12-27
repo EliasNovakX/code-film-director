@@ -1,0 +1,4 @@
+interface:
+  display_name: "代码动画导演"
+  short_description: "从原创选题到写实三维短片，先看动态粗稿，再逐段对比动作、光影和声音。"
+  default_prompt: "用 $code-film-director 把一个日常物件拍成原创短片。先给故事和关键镜头，再选一段最能检验重量感的动作做动态小样。"
